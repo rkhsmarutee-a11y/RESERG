@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Global Design Outsourcing Pitch — RESRG Automotive Competitor Landscape by Bengaluru Design Studio">
+<title>RESRG Automotive | Global Competitor Pitch Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* ─── RESET & BASE ─── */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+:root {
+  --bg:          #ffffff;
+  --surface:     #f5f5f5;
+  --surface2:    #ebebeb;
+  --border:      rgba(0,0,0,0.10);
+  --gold:        #b5760f;
+  --gold-light:  #9a6200;
+  --gold-dim:    rgba(181,118,15,0.12);
+  --blue:        #2563a8;
+  --blue-dim:    rgba(37,99,168,0.10);
+  --green:       #1e8a4a;
+  --green-dim:   rgba(30,138,74,0.10);
+  --text:        #1a1a1a;
+  --text-mid:    #444444;
+  --text-dim:    #777777;
+  --tier1:       #c9933a;
+  --tier2:       #5b9bd5;
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ─── NAV ─── */
+nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(0,0,0,0.12);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 48px;
+  height: 60px;
+}
+.nav-brand {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.1rem; font-weight: 600;
+  color: var(--text); letter-spacing: 0.03em;
+}
+.nav-brand span { color: var(--gold); }
+.nav-links { display: flex; gap: 32px; list-style: none; }
+.nav-links a {
+  font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--text-mid); text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--gold); }
+.nav-tag {
+  font-size: 12px; padding: 4px 12px;
+  border: 1px solid var(--border); border-radius: 20px;
+  color: var(--text-dim); letter-spacing: 0.08em;
+}
+
+/* ─── HERO ─── */
+.hero {
+  padding: 100px 80px 80px;
+  position: relative; overflow: hidden;
+  border-bottom: 1px solid rgba(0,0,0,0.12);
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 80% 30%, rgba(181,118,15,0.05) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 10% 80%, rgba(37,99,168,0.04) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 24px;
+  display: flex; align-items: center; gap: 12px;
+}
+.hero-eyebrow::after {
+  content: ''; display: inline-block;
+  width: 60px; height: 1px; background: var(--gold); opacity: 0.4;
+}
+.hero h1 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(3rem, 7vw, 6rem);
+  font-weight: 700; line-height: 0.95;
+  color: var(--text); margin-bottom: 32px;
+}
+.hero h1 em {
+  font-style: italic; color: var(--gold);
+}
+.hero-sub {
+  font-size: 16px; color: var(--text-mid); max-width: 680px;
+  line-height: 1.8; margin-bottom: 48px;
+}
+.hero-stats {
+  display: flex; gap: 0; flex-wrap: wrap;
+  border: 1px solid var(--border); border-radius: 8px;
+  overflow: hidden; max-width: 720px;
+}
+.stat {
+  flex: 1; min-width: 140px;
+  padding: 24px 28px;
+  border-right: 1px solid var(--border);
+}
+.stat:last-child { border-right: none; }
+.stat-num {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 2.4rem; font-weight: 700; color: var(--gold);
+  line-height: 1;
+}
+.stat-label {
+  font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--text-dim); margin-top: 6px;
+}
+
+/* ─── OPPORTUNITY PANEL ─── */
+.opportunity {
+  background: var(--surface);
+  border-bottom: 1px solid rgba(0,0,0,0.12);
+  padding: 60px 80px;
+}
+.section-header {
+  display: flex; align-items: center; gap: 16px;
+  margin-bottom: 40px;
+}
+.section-header h2 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 2rem; font-weight: 600;
+}
+.section-line {
+  flex: 1; height: 1px; background: var(--border);
+}
+.opp-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px; background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 8px; overflow: hidden;
+}
+.opp-card {
+  background: #fafafa; padding: 32px 28px;
+}
+.opp-icon {
+  font-size: 1.8rem; margin-bottom: 16px;
+}
+.opp-card h3 {
+  font-size: 14px; font-weight: 600; letter-spacing: 0.05em;
+  text-transform: uppercase; color: var(--text);
+  margin-bottom: 10px;
+}
+.opp-card p {
+  font-size: 13px; color: var(--text-mid); line-height: 1.7;
+}
+
+/* ─── TIER SECTION ─── */
+.tier-section {
+  padding: 80px 80px 0;
+}
+.tier-header {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  margin-bottom: 48px; gap: 32px; flex-wrap: wrap;
+}
+.tier-title-block {}
+.tier-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase;
+  padding: 6px 16px; border-radius: 20px; margin-bottom: 16px;
+  font-weight: 500;
+}
+.tier-badge.t1 { background: var(--gold-dim); color: var(--gold); border: 1px solid rgba(201,147,58,0.25); }
+.tier-badge.t2 { background: var(--blue-dim); color: var(--blue); border: 1px solid rgba(91,155,213,0.25); }
+.tier-title-block h2 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 2.8rem; font-weight: 700; line-height: 1.1;
+}
+.tier-desc {
+  max-width: 480px; font-size: 14px; color: var(--text-mid); line-height: 1.8;
+}
+
+/* ─── COMPANY CARD ─── */
+.companies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(580px, 1fr));
+  gap: 1px; background: var(--border);
+  margin-bottom: 1px;
+}
+.co-card {
+  background: var(--surface);
+  padding: 44px 48px;
+  position: relative;
+  transition: background 0.2s;
+}
+.co-card:hover { background: var(--surface2); }
+.co-card::before {
+  content: '';
+  position: absolute; left: 0; top: 0; bottom: 0;
+  width: 3px;
+}
+.co-card.t1::before { background: var(--gold); }
+.co-card.t2::before { background: var(--blue); }
+
+.co-top {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; margin-bottom: 28px;
+}
+.co-name-block {}
+.co-num {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 3.5rem; font-weight: 700; line-height: 1;
+  opacity: 0.08; flex-shrink: 0; margin-top: -8px;
+}
+.co-name {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.7rem; font-weight: 700; line-height: 1.15;
+  margin-bottom: 4px;
+}
+.co-flag-loc {
+  font-size: 12px; color: var(--text-mid);
+  letter-spacing: 0.05em;
+}
+
+/* Tier pill inline */
+.tier-pill {
+  font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase;
+  padding: 3px 10px; border-radius: 4px; font-weight: 600; flex-shrink: 0;
+}
+.tier-pill.t1 { background: var(--gold-dim); color: var(--gold); }
+.tier-pill.t2 { background: var(--blue-dim); color: var(--blue); }
+
+/* Info rows */
+.info-row {
+  display: grid; grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px 24px; margin-bottom: 28px;
+}
+.info-cell .lbl {
+  font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--text-dim); margin-bottom: 4px;
+}
+.info-cell .val {
+  font-size: 13px; color: var(--text); line-height: 1.45;
+}
+.info-cell .val.highlight { color: var(--gold-light); font-weight: 500; }
+
+.divider { height: 1px; background: var(--border); margin: 24px 0; }
+
+/* Sub sections */
+.sub-label {
+  font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 8px;
+}
+.sub-label.blue { color: var(--blue); }
+.sub-text {
+  font-size: 13px; color: var(--text-mid); line-height: 1.75;
+}
+
+/* Scope tags */
+.scope-tags {
+  display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 20px;
+}
+.scope-tag {
+  font-size: 12px; padding: 4px 12px; border-radius: 4px;
+  color: var(--text-mid); border: 1px solid var(--border);
+  letter-spacing: 0.04em;
+}
+
+/* Likelihood bar */
+.likelihood {
+  display: flex; align-items: center; gap: 12px; margin-top: 8px;
+}
+.likelihood-label {
+  font-size: 12px; color: var(--text-dim); letter-spacing: 0.08em;
+  text-transform: uppercase; white-space: nowrap;
+}
+.likelihood-bar {
+  flex: 1; height: 3px; background: var(--border); border-radius: 2px;
+  overflow: hidden;
+}
+.likelihood-fill {
+  height: 100%; border-radius: 2px;
+  transition: width 0.6s ease;
+}
+.likelihood-fill.high   { background: var(--gold); width: 90%; }
+.likelihood-fill.medium { background: var(--blue); width: 60%; }
+.likelihood-fill.emerging { background: var(--green); width: 40%; }
+.likelihood-pct {
+  font-size: 12px; font-weight: 500; min-width: 32px; text-align: right;
+}
+.likelihood-pct.high    { color: var(--gold); }
+.likelihood-pct.medium  { color: var(--blue); }
+.likelihood-pct.emerging{ color: var(--green); }
+
+/* Links */
+.co-links {
+  display: flex; gap: 10px; margin-top: 24px; flex-wrap: wrap;
+}
+.co-link {
+  font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--text-dim); text-decoration: none;
+  padding: 7px 16px; border: 1px solid var(--border); border-radius: 4px;
+  transition: all 0.2s;
+}
+.co-link:hover { color: var(--gold); border-color: rgba(201,147,58,0.4); }
+.co-link.li:hover { color: var(--blue); border-color: rgba(91,155,213,0.4); }
+
+/* ─── APPROACH MATRIX ─── */
+.approach-section {
+  padding: 80px 80px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid rgba(0,0,0,0.12);
+}
+.approach-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 1px; background: var(--border);
+  border: 1px solid var(--border); border-radius: 8px;
+  overflow: hidden; margin-top: 40px;
+}
+.ap-card {
+  background: #fafafa; padding: 36px 32px;
+}
+.ap-step {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 3rem; font-weight: 700;
+  color: rgba(181,118,15,0.25); line-height: 1; margin-bottom: 16px;
+}
+.ap-card h3 {
+  font-size: 14px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.08em; margin-bottom: 12px; color: var(--text);
+}
+.ap-card p { font-size: 13px; color: var(--text-mid); line-height: 1.75; }
+
+/* ─── FOOTER ─── */
+footer {
+  padding: 48px 80px;
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
+}
+.footer-brand {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.3rem; font-weight: 600;
+}
+.footer-brand span { color: var(--gold); }
+footer p { font-size: 12px; color: var(--text-dim); }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  nav { padding: 0 24px; }
+  .nav-links { display: none; }
+  .hero, .opportunity, .tier-section, .approach-section, footer {
+    padding-left: 24px; padding-right: 24px;
+  }
+  .hero { padding-top: 60px; }
+  .opp-grid { grid-template-columns: 1fr 1fr; }
+  .companies-grid { grid-template-columns: 1fr; }
+  .info-row { grid-template-columns: 1fr 1fr; }
+  .approach-grid { grid-template-columns: 1fr; }
+  .hero-stats { flex-direction: column; }
+  .stat { border-right: none; border-bottom: 1px solid rgba(0,0,0,0.12); }
+  .stat:last-child { border-bottom: none; }
+}
+@media (max-width: 540px) {
+  .opp-grid { grid-template-columns: 1fr; }
+  .info-row { grid-template-columns: 1fr; }
+  .co-card { padding: 28px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">BLR Design Studio <span>×</span> BD Intelligence</div>
+  <ul class="nav-links">
+    <li><a href="#opportunity">Opportunity</a></li>
+    <li><a href="#tier1">Tier 1</a></li>
+    <li><a href="#tier2">Tier 2</a></li>
+    <li><a href="#michigan">Michigan</a></li>
+    <li><a href="#approach">Approach</a></li>
+  </ul>
+  <div class="nav-tag">Confidential — Internal Use</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">Bengaluru Design Studio — Business Development 2025</div>
+  <h1>Global Competitor<br>Pitch <em>Intelligence</em><br>Report</h1>
+  <p class="hero-sub">
+    RESRG Automotive (the merger of REHAU Automotive + SRG Global) operates across 22 production sites on 4 continents, specialising in integrated exterior and interior systems. This report maps their global Tier 1 and Tier 2 competitors — all high-value prospects for our Bengaluru design studio to pitch outsourced design services.
+  </p>
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num">16</div>
+      <div class="stat-label">Target Companies</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">8</div>
+      <div class="stat-label">Tier 1 Prospects</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">8</div>
+      <div class="stat-label">Tier 2 Prospects</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">4</div>
+      <div class="stat-label">Continents Covered</div>
+    </div>
+  </div>
+</section>
+
+<!-- OPPORTUNITY SCOPE -->
+<section class="opportunity" id="opportunity">
+  <div class="section-header">
+    <h2>Opportunity Scope</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="opp-grid">
+    <div class="opp-card">
+      <div class="opp-icon">🎨</div>
+      <h3>CMF Design</h3>
+      <p>Colour, Material & Finish ideation and presentation decks for interior and exterior components. High outsource frequency across all Tier 1s.</p>
+    </div>
+    <div class="opp-card">
+      <div class="opp-icon">📐</div>
+      <h3>A-Surface Surfacing</h3>
+      <p>Class-A surface development for bumpers, fascias, grilles, door panels and consoles. CAD-heavy, ideal for Bengaluru delivery model.</p>
+    </div>
+    <div class="opp-card">
+      <div class="opp-icon">💡</div>
+      <h3>Concept Visualisation</h3>
+      <p>Sketch-to-render pipelines, design theme packages, and digital clay/visualisation for pitch and engineering review cycles.</p>
+    </div>
+    <div class="opp-card">
+      <div class="opp-icon">🚗</div>
+      <h3>Exterior Styling</h3>
+      <p>Grille design, trim strip styling, lighting signature design, and decorative element development — all frequent outsource tasks at Tier 2 level.</p>
+    </div>
+    <div class="opp-card">
+      <div class="opp-icon">🖥️</div>
+      <h3>HMI & Cockpit UX</h3>
+      <p>Human-machine interface visual design, cockpit layout concepts, and smart cabin user experience — growing fast with EV platforms.</p>
+    </div>
+    <div class="opp-card">
+      <div class="opp-icon">🔩</div>
+      <h3>Engineering Design</h3>
+      <p>2D/3D production drawings, DFM support, DFMEA illustration, and technical documentation packages for tooling and production.</p>
+    </div>
+    <div class="opp-card">
+      <div class="opp-icon">🌿</div>
+      <h3>Sustainable Design</h3>
+      <p>Material innovation graphics, bio-material storytelling decks, and recyclability design visual communication for OEM sustainability programmes.</p>
+    </div>
+    <div class="opp-card">
+      <div class="opp-icon">📦</div>
+      <h3>Brand & Marketing</h3>
+      <p>Supplier capability decks, trade show graphics, product launch visuals, and corporate identity support — often fully outsourced by Tier 2s.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TIER 1 -->
+<section class="tier-section" id="tier1">
+  <div class="tier-header">
+    <div class="tier-title-block">
+      <div class="tier-badge t1">● Tier 1 Suppliers</div>
+      <h2>Global System<br>Integrators</h2>
+    </div>
+    <p class="tier-desc">
+      Tier 1 companies supply directly to OEMs. They have large internal design teams but consistently outsource specialised design work — particularly A-surface development, CMF, concept visualisation, and digital rendering — to external studios. India is an established outsourcing destination for most of these companies.
+    </p>
+  </div>
+</section>
+
+<div class="companies-grid" id="tier1-cards">
+
+  <!-- T1-01: Magna -->
+  <div class="co-card t1">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t1">Tier 1</span>
+        </div>
+        <div class="co-name">Magna International</div>
+        <div class="co-flag-loc">🇨🇦 Aurora, Ontario, Canada</div>
+      </div>
+      <div class="co-num">01</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (2024)</div><div class="val highlight">$44.2B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="val">~170,000</div></div>
+      <div class="info-cell"><div class="lbl">Production Sites</div><div class="val">343 plants, 28 countries</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Exteriors, interiors, seating, closures, mirrors, full-vehicle assembly</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">GM, Ford, BMW, Mercedes, Toyota, Stellantis, VW</div></div>
+      <div class="info-cell"><div class="lbl">India Presence</div><div class="val">Pune, Bengaluru engineering centres</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">A-Surface Design</span>
+      <span class="scope-tag">CMF Decks</span>
+      <span class="scope-tag">CAD/CAM Support</span>
+      <span class="scope-tag">Concept Visualisation</span>
+      <span class="scope-tag">Digital Surfacing</span>
+      <span class="scope-tag">Programme Graphics</span>
+    </div>
+    <div class="sub-label">Opportunity Scope</div>
+    <div class="sub-text">
+      World's most diversified auto supplier. Their decentralised model means each division (Magna Exteriors, Cosma, Magna Mirrors) independently sources design support. India-based engineering hubs are already established. Pitch to individual division Purchasing heads — avoid corporate-level; go divisional. CMF and digital rendering are fastest in-roads.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill high"></div></div>
+      <span class="likelihood-pct high">High</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.magna.com" target="_blank">magna.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/magna-international" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T1-02: Forvia -->
+  <div class="co-card t1">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t1">Tier 1</span>
+        </div>
+        <div class="co-name">Forvia</div>
+        <div class="co-flag-loc">🇫🇷 Nanterre, France (Faurecia + Hella)</div>
+      </div>
+      <div class="co-num">02</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue</div><div class="val highlight">~€25–27B EUR</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~157,000</div></div>
+      <div class="info-cell"><div class="lbl">Countries</div><div class="val">35+ countries</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Seating, dashboards, door panels, consoles, acoustic systems, lighting</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">VW, Stellantis, Renault-Nissan, Ford, GM, BMW, Hyundai-Kia</div></div>
+      <div class="info-cell"><div class="lbl">India Presence</div><div class="val">Chennai, Pune engineering offices</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">CMF Design</span>
+      <span class="scope-tag">Digital Surfacing</span>
+      <span class="scope-tag">Interior Concept Design</span>
+      <span class="scope-tag">Ergonomic Layouts</span>
+      <span class="scope-tag">Cockpit Visualisation</span>
+      <span class="scope-tag">Material Storytelling</span>
+    </div>
+    <div class="sub-label">Opportunity Scope</div>
+    <div class="sub-text">
+      Formed by the 2022 Faurecia + Hella merger, Forvia is the #1 vehicle interior and emission control tech company in the world. They use external design studios heavily for CMF, digital surfacing, and interior concept design. Their India engineering offices in Chennai and Pune create a natural entry point. Approach their Global Purchasing or India Design/Engineering Centre leads. Prioritise CMF, A-surface, and ambient lighting design as pitch angles.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill high"></div></div>
+      <span class="likelihood-pct high">High</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.forvia.com" target="_blank">forvia.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/forvia" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T1-03: OPmobility -->
+  <div class="co-card t1">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t1">Tier 1</span>
+        </div>
+        <div class="co-name">OPmobility</div>
+        <div class="co-flag-loc">🇫🇷 Levallois-Perret, France (formerly Plastic Omnium)</div>
+      </div>
+      <div class="co-num">03</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (2024)</div><div class="val highlight">€11.6B EUR</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~39,000</div></div>
+      <div class="info-cell"><div class="lbl">Sites</div><div class="val">150 plants, 40 R&D centres, 28 countries</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Exterior systems, bumpers, tailgates, lighting, front-end modules</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">BMW, Mercedes, VW, Toyota, PSA, Renault, GM</div></div>
+      <div class="info-cell"><div class="lbl">India Expansion</div><div class="val">New plants in Maharashtra & Haryana (2024–25)</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Bumper Surface Design</span>
+      <span class="scope-tag">Fascia Styling</span>
+      <span class="scope-tag">Lighting Design</span>
+      <span class="scope-tag">Exterior Concept Renders</span>
+      <span class="scope-tag">Grille Design</span>
+      <span class="scope-tag">EV Front-End Styling</span>
+    </div>
+    <div class="sub-label">Opportunity Scope</div>
+    <div class="sub-text">
+      OPmobility is in active India expansion mode — 2 new plants planned in Maharashtra and Haryana. This creates immediate demand for local design support. Their exterior styling, bumper & fascia surface design, and lighting design workflows are prime outsourcing candidates. Approach their India Operations heads in Maharashtra, or their R&D Purchasing in France. EV exterior styling and de-chroming design alternatives are strong pitch hooks.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill medium"></div></div>
+      <span class="likelihood-pct medium">Emerging</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.opmobility.com" target="_blank">opmobility.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/opmobility" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T1-04: Grupo Antolin -->
+  <div class="co-card t1">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t1">Tier 1</span>
+        </div>
+        <div class="co-name">Grupo Antolin</div>
+        <div class="co-flag-loc">🇪🇸 Burgos, Spain</div>
+      </div>
+      <div class="co-num">04</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (2024)</div><div class="val highlight">€4.19B EUR</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~20,000</div></div>
+      <div class="info-cell"><div class="lbl">Sites</div><div class="val">111 plants, 23 countries</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Headliners, door systems, cockpits, overhead consoles, interior lighting</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">VW, Renault, BMW, Stellantis, Ford, Toyota, Daimler</div></div>
+      <div class="info-cell"><div class="lbl">Strategy</div><div class="val">2023–26 Cost Transformation Plan active</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Interior Concept Design</span>
+      <span class="scope-tag">CMF Decks</span>
+      <span class="scope-tag">Digital Prototyping</span>
+      <span class="scope-tag">Overhead System Styling</span>
+      <span class="scope-tag">Lighting Design</span>
+      <span class="scope-tag">Sustainability Visuals</span>
+    </div>
+    <div class="sub-label">Opportunity Scope</div>
+    <div class="sub-text">
+      Antolin's 2023–2026 Transformation Plan explicitly targets cost reduction and operational efficiency — making design outsourcing a live commercial conversation. Their headliner, cockpit & door system BUs use external design resources regularly. Interior concept design, CMF, and digital prototyping are strong entry points. Engage via their Purchasing Director Claudio di Gregorio or Technology Solutions division. Lead with a cost-efficiency and design velocity pitch.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill high"></div></div>
+      <span class="likelihood-pct high">High</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.antolin.com" target="_blank">antolin.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/grupo-antolin" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T1-05: Yanfeng -->
+  <div class="co-card t1">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t1">Tier 1</span>
+        </div>
+        <div class="co-name">Yanfeng Automotive</div>
+        <div class="co-flag-loc">🇨🇳 Shanghai, China / 🇺🇸 Novi, Michigan, USA</div>
+      </div>
+      <div class="co-num">05</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (est.)</div><div class="val highlight">~$13–15B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~68,000</div></div>
+      <div class="info-cell"><div class="lbl">R&D Centres</div><div class="val">13 centres, 7,000-strong tech team</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Instrument panels, door panels, cockpit electronics, consoles, seating, passive safety</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">VW, GM, Ford, Stellantis, Toyota, BMW, Hyundai</div></div>
+      <div class="info-cell"><div class="lbl">Focus</div><div class="val">Smart Cabin, lightweight tech, HMI</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">HMI / UX Design</span>
+      <span class="scope-tag">Cockpit Concept Visuals</span>
+      <span class="scope-tag">Smart Cabin Styling</span>
+      <span class="scope-tag">Ambient Lighting Design</span>
+      <span class="scope-tag">CMF</span>
+      <span class="scope-tag">Interior Render Decks</span>
+    </div>
+    <div class="sub-label">Opportunity Scope</div>
+    <div class="sub-text">
+      World's largest automotive interiors company. Their "Smart Cabin" focus drives significant need for HMI/UX, cockpit concept visualisation, and interior ambient lighting design from external specialists. North America design operations (Novi, Michigan) are the best entry point for design partnerships. Pitch with an EV interior / smart cabin angle — this is their declared strategic priority and the area where external design thinking is most valued.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill medium"></div></div>
+      <span class="likelihood-pct medium">Medium</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.yanfeng.com" target="_blank">yanfeng.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/yanfeng-automotive" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T1-06: Motherson -->
+  <div class="co-card t1">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t1">Tier 1</span>
+        </div>
+        <div class="co-name">Samvardhana Motherson</div>
+        <div class="co-flag-loc">🇮🇳 Noida, UP, India (Global Headquarters)</div>
+      </div>
+      <div class="co-num">06</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (FY2025)</div><div class="val highlight">~$13B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~129,000+</div></div>
+      <div class="info-cell"><div class="lbl">Countries</div><div class="val">41 countries, 180,000+ workforce</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Dashboards, bumpers, door trims, wiring harnesses, mirrors, vision systems</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">BMW, Mercedes, VW, Maruti Suzuki, Hyundai, Toyota, Honda</div></div>
+      <div class="info-cell"><div class="lbl">India Edge</div><div class="val">India-HQ'd — culturally aligned, appreciates Indian design talent</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">A-Surface Styling</span>
+      <span class="scope-tag">CMF Presentations</span>
+      <span class="scope-tag">Dashboard Design</span>
+      <span class="scope-tag">Door Trim Styling</span>
+      <span class="scope-tag">Bumper Design</span>
+      <span class="scope-tag">Material Innovation Decks</span>
+    </div>
+    <div class="sub-label">Opportunity Scope</div>
+    <div class="sub-text">
+      India-headquartered and the most culturally accessible prospect on this list. Motherson's Modules & Polymer Products division (dashboards, door trims, bumpers) regularly engages external design studios for A-surface styling, CMF, and digital surfacing work. Being Bengaluru-based is a distinct advantage here — they understand and actively value Indian design talent. Approach their procurement and design leads directly with an India-made, global-quality pitch.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill high"></div></div>
+      <span class="likelihood-pct high">High ★ Priority</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.motherson.com" target="_blank">motherson.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/motherson-group" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T1-07: IAC Group -->
+  <div class="co-card t1">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t1">Tier 1</span>
+        </div>
+        <div class="co-name">IAC Group</div>
+        <div class="co-flag-loc">🇱🇺 Luxembourg (Ops HQ: Southfield, Michigan, USA)</div>
+      </div>
+      <div class="co-num">07</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (est.)</div><div class="val highlight">~$5.3B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~10,000–12,000</div></div>
+      <div class="info-cell"><div class="lbl">Facilities</div><div class="val">27 locations, 9 countries</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Instrument panels, door panels, headliners, overhead systems, consoles, exterior trim</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">GM, Ford, Stellantis, BMW, Mercedes, VW, Audi</div></div>
+      <div class="info-cell"><div class="lbl">India Link</div><div class="val">India ops under Lumax Auto Technologies (75% stake)</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Interior Concept Design</span>
+      <span class="scope-tag">Door Panel Styling</span>
+      <span class="scope-tag">IP Surfacing</span>
+      <span class="scope-tag">Material Visualisation</span>
+      <span class="scope-tag">Brand Capability Decks</span>
+    </div>
+    <div class="sub-label">Opportunity Scope</div>
+    <div class="sub-text">
+      IAC is a pure-play interior trim Tier 1 with a history of cost-focused restructuring — making them very receptive to outsourced design support. Their India operations (via Lumax Auto Technologies) offer a local engagement route. Interior concept design, door panel styling, and instrument panel surfacing are strong pitch areas. IAC's innovation-forward positioning (they unveiled a fashion-auto design gown at the North American Auto Show) signals an appetite for bold external design collaboration.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill medium"></div></div>
+      <span class="likelihood-pct medium">Medium</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.iacgroup.com" target="_blank">iacgroup.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/iac-group" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T1-08: Toyota Boshoku -->
+  <div class="co-card t1">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t1">Tier 1</span>
+        </div>
+        <div class="co-name">Toyota Boshoku</div>
+        <div class="co-flag-loc">🇯🇵 Kariya, Aichi, Japan</div>
+      </div>
+      <div class="co-num">08</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (FY2025)</div><div class="val highlight">~¥1.7T (~$11B USD)</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~36,000</div></div>
+      <div class="info-cell"><div class="lbl">Network</div><div class="val">67 group companies, 17 countries</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Seats, door trims, headliners, filters, powertrain components, fabric design</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">Toyota Group (primary), Honda, Daihatsu, Lexus</div></div>
+      <div class="info-cell"><div class="lbl">India Presence</div><div class="val">Bengaluru, Chennai — Toyota Kirloskar supply chain</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Interior Concept Design</span>
+      <span class="scope-tag">Seat Fabric Design</span>
+      <span class="scope-tag">CMF</span>
+      <span class="scope-tag">Door Trim Styling</span>
+      <span class="scope-tag">Digital Visualisation</span>
+      <span class="scope-tag">Material Innovation</span>
+    </div>
+    <div class="sub-label">Opportunity Scope</div>
+    <div class="sub-text">
+      Toyota Boshoku has a direct manufacturing presence in Bengaluru — making this the most geographically accessible prospect on this list. Their interior concept design, seat fabric design, CMF, and digital visualisation work are frequently outsourced. Being a Toyota Group company means quality-first culture; pitch with a portfolio-led approach and show IATF 16949-aligned process discipline. Approach via their India procurement or design studio heads — the proximity advantage is significant.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill medium"></div></div>
+      <span class="likelihood-pct medium">Emerging ★ Local</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.toyota-boshoku.com/global" target="_blank">toyota-boshoku.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/toyota-boshoku-corporation" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+</div><!-- /tier1-cards -->
+
+<!-- TIER 2 -->
+<section class="tier-section" id="tier2" style="padding-top: 80px;">
+  <div class="tier-header">
+    <div class="tier-title-block">
+      <div class="tier-badge t2">● Tier 2 Suppliers</div>
+      <h2>Component &<br>Sub-System Makers</h2>
+    </div>
+    <p class="tier-desc">
+      Tier 2 companies supply components and sub-systems to Tier 1s. They often have smaller or no internal design teams — making them high-value outsourcing prospects. They need design to win bids from Tier 1s, but rarely have dedicated studio capacity. Design is frequently 100% outsourced at this level.
+    </p>
+  </div>
+</section>
+
+<div class="companies-grid" id="tier2-cards">
+
+  <!-- T2-01: Flex-N-Gate -->
+  <div class="co-card t2">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t2">Tier 2 / 1</span>
+        </div>
+        <div class="co-name">Flex-N-Gate</div>
+        <div class="co-flag-loc">🇺🇸 Urbana, Illinois, USA</div>
+      </div>
+      <div class="co-num">09</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (2024)</div><div class="val highlight">~$6.8–8B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~27,000</div></div>
+      <div class="info-cell"><div class="lbl">Facilities</div><div class="val">76 facilities, 10 countries</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Bumpers, fascias, exterior trim, lighting, hinges, stampings, plastic injection moulded parts</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">Ford, GM, Toyota, Stellantis, Nissan</div></div>
+      <div class="info-cell"><div class="lbl">Owner</div><div class="val">Shahid Khan (private)</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label blue">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Bumper Surface Design</span>
+      <span class="scope-tag">Exterior Trim Styling</span>
+      <span class="scope-tag">Lighting Integration Design</span>
+      <span class="scope-tag">Fascia Renders</span>
+      <span class="scope-tag">Bid Package Visuals</span>
+    </div>
+    <div class="sub-label blue">Opportunity Scope</div>
+    <div class="sub-text">
+      Flex-N-Gate is a vertically integrated bumper and exterior trim powerhouse. Known for winning Ford and GM World Excellence Awards. They design and manufacture in-house but use external studios for concept development, bid visualisation, and specialty styling work. Their EV platform pivot (active air dams, front-end structures without grilles) creates new design needs. Approach VP of Procurement Karen Robertson or their Engineering Centres in Michigan. Bumper/fascia surface design and EV exterior concepts are the strongest hooks.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill medium"></div></div>
+      <span class="likelihood-pct medium">Medium</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.flex-n-gate.com" target="_blank">flex-n-gate.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/flex-n-gate" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T2-02: Minth Group -->
+  <div class="co-card t2">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t2">Tier 2</span>
+        </div>
+        <div class="co-name">Minth Group</div>
+        <div class="co-flag-loc">🇹🇼 Taipei, Taiwan (Op. HQ: Ningbo, China)</div>
+      </div>
+      <div class="co-num">10</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (2024)</div><div class="val highlight">~RMB 23.15B (~$3.2B USD)</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~30,000+</div></div>
+      <div class="info-cell"><div class="lbl">Sites</div><div class="val">50+ plants, 5 R&D centres, 10 countries</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Exterior trim strips, chrome decorative parts, body structural parts, aluminium battery cases, seals</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">Honda, Toyota, Nissan, BMW, VW, Tesla, BYD</div></div>
+      <div class="info-cell"><div class="lbl">Global Sites</div><div class="val">USA, Mexico, Germany, UK, Serbia, Czech Rep., Thailand</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label blue">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Decorative Trim Styling</span>
+      <span class="scope-tag">Chrome-to-PVD Design</span>
+      <span class="scope-tag">Body Strip Concepts</span>
+      <span class="scope-tag">EV Smart Front-Face Design</span>
+      <span class="scope-tag">Battery Housing Aesthetics</span>
+      <span class="scope-tag">Brand Pitch Decks</span>
+    </div>
+    <div class="sub-label blue">Opportunity Scope</div>
+    <div class="sub-text">
+      Minth is one of the world's top 100 automotive component manufacturers and a direct competitor to SRG Global (now part of RESRG). They specialise in exactly the same exterior decorative trim and chrome plating space. With the global industry shift from chrome to PVD / high-gloss black finishes (de-chroming trend), Minth urgently needs design support for alternative surface finish concepts. Their EV "Smart Front Face" new product line also needs concept design input. Approach via their international sales offices in Germany (BMW/VW accounts) or the US.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill high"></div></div>
+      <span class="likelihood-pct high">High</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.minthgroup.com" target="_blank">minthgroup.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/minth-group" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T2-03: Toyoda Gosei -->
+  <div class="co-card t2">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t2">Tier 2 / 1</span>
+        </div>
+        <div class="co-name">Toyoda Gosei</div>
+        <div class="co-flag-loc">🇯🇵 Kiyosu, Aichi, Japan</div>
+      </div>
+      <div class="co-num">11</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (FY2025)</div><div class="val highlight">~¥1.12T (~$7.5B USD)</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~40,000+, 67 group companies</div></div>
+      <div class="info-cell"><div class="lbl">Countries</div><div class="val">17 countries, 24 Americas locations</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Weatherstrips, interior & exterior parts, airbags, steering wheels, functional components, LEDs</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">Toyota Group (primary), Honda, GM, Ford</div></div>
+      <div class="info-cell"><div class="lbl">India</div><div class="val">Expanding airbag & safety production in India (2024–25)</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label blue">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Interior & Exterior Part Styling</span>
+      <span class="scope-tag">Weatherstrip Design</span>
+      <span class="scope-tag">Steering Wheel CMF</span>
+      <span class="scope-tag">LED Integration Concepts</span>
+      <span class="scope-tag">Safety System Visuals</span>
+      <span class="scope-tag">Product Launch Graphics</span>
+    </div>
+    <div class="sub-label blue">Opportunity Scope</div>
+    <div class="sub-text">
+      Toyoda Gosei is scaling India operations rapidly (airbags, safety systems), creating immediate local design support demand. Their interior and exterior styling, LED integration concepts, and functional part CMF work are external-design-friendly. Troy, Michigan (Americas HQ) and Japan are primary contact points. Their record revenue trajectory (FY2025) signals healthy investment budgets. Pitch with Toyota quality standards alignment — show IATF process discipline alongside creative credentials.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill medium"></div></div>
+      <span class="likelihood-pct medium">Medium</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.toyoda-gosei.com" target="_blank">toyoda-gosei.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/toyoda-gosei" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T2-04: Autoneum -->
+  <div class="co-card t2">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t2">Tier 2</span>
+        </div>
+        <div class="co-name">Autoneum</div>
+        <div class="co-flag-loc">🇨🇭 Winterthur, Switzerland</div>
+      </div>
+      <div class="co-num">12</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (2025)</div><div class="val highlight">CHF 2.29B (~$2.5B USD)</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~16,400</div></div>
+      <div class="info-cell"><div class="lbl">Presence</div><div class="val">Global, supplying most major OEMs</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Acoustic & thermal insulation systems, carpet systems, underbody liners, noise-reduction solutions</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">Most global OEMs — VW, BMW, Ford, GM, Toyota, Stellantis</div></div>
+      <div class="info-cell"><div class="lbl">Focus</div><div class="val">Sustainable materials, EV acoustic solutions</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label blue">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Material Innovation Visuals</span>
+      <span class="scope-tag">Product Concept Design</span>
+      <span class="scope-tag">Sustainability Storytelling</span>
+      <span class="scope-tag">Trade Show Graphics</span>
+      <span class="scope-tag">OEM Bid Decks</span>
+      <span class="scope-tag">Interior Acoustic Design</span>
+    </div>
+    <div class="sub-label blue">Opportunity Scope</div>
+    <div class="sub-text">
+      Autoneum is the global leader in vehicle acoustic and thermal insulation — a Tier 2 often overlooked in design pitch lists. As EVs eliminate engine noise, the interior acoustic environment becomes a design priority, and Autoneum is at the centre of this. They need design support for material innovation visualisation, bid package presentation, and sustainability communication decks (they are deeply invested in recyclable and bio-based materials). Their Swiss HQ and global presence make them a premium-positioned pitch target.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill medium"></div></div>
+      <span class="likelihood-pct medium">Medium</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.autoneum.com" target="_blank">autoneum.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/autoneum" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T2-05: Inteva Products -->
+  <div class="co-card t2">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t2">Tier 1 / 2</span>
+        </div>
+        <div class="co-name">Inteva Products</div>
+        <div class="co-flag-loc">🇺🇸 Troy, Michigan, USA</div>
+      </div>
+      <div class="co-num">13</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (est.)</div><div class="val highlight">~$1–2B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~9,000</div></div>
+      <div class="info-cell"><div class="lbl">Facilities</div><div class="val">30 sites, 16 countries</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Instrument panels, door trim modules, consoles, latch systems, roof systems, motors & electronics</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">100+ global & regional OEMs</div></div>
+      <div class="info-cell"><div class="lbl">India Presence</div><div class="val">Active India & Mexico expansion in 2024–25</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label blue">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Interior Module Design</span>
+      <span class="scope-tag">IP Surface Styling</span>
+      <span class="scope-tag">Door Trim Concepts</span>
+      <span class="scope-tag">Inteather™ Material Graphics</span>
+      <span class="scope-tag">Lightweighting Visuals</span>
+      <span class="scope-tag">OEM Presentation Decks</span>
+    </div>
+    <div class="sub-label blue">Opportunity Scope</div>
+    <div class="sub-text">
+      Inteva is actively expanding in India (new manufacturing & engineering facilities in 2024–25) — making this a timely pitch opportunity. They specialise in interior systems with their own Inteather™ material (leather-alternative TPO) and InLite™ lightweighting platform. Both need design storytelling and CMF concept work. Their R&D centres on four continents support rapid prototyping — pitch with a design-to-prototype pipeline angle. Approach their India expansion team or their Troy, Michigan design engineering heads.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill high"></div></div>
+      <span class="likelihood-pct high">High — India Expansion</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.intevaproducts.com" target="_blank">intevaproducts.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/inteva-products-llc" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T2-06: Plasman -->
+  <div class="co-card t2">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t2">Tier 2</span>
+        </div>
+        <div class="co-name">Plasman</div>
+        <div class="co-flag-loc">🇨🇦 Windsor, Ontario, Canada</div>
+      </div>
+      <div class="co-num">14</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (est.)</div><div class="val highlight">~$400–600M USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~3,500+</div></div>
+      <div class="info-cell"><div class="lbl">Focus</div><div class="val">North America — US, Canada, Mexico</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Exterior plastic components, bumpers, grille assemblies, body panels, decorative trim, painting</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">Ford, GM, Stellantis, Toyota, FCA — major NA OEMs</div></div>
+      <div class="info-cell"><div class="lbl">Listed As</div><div class="val">Direct Minth Group competitor (Owler listing)</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label blue">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Grille Assembly Design</span>
+      <span class="scope-tag">Bumper Styling</span>
+      <span class="scope-tag">Paint & Finish Concepts</span>
+      <span class="scope-tag">Exterior Trim Concepts</span>
+      <span class="scope-tag">Bid Package Design</span>
+      <span class="scope-tag">Marketing Collateral</span>
+    </div>
+    <div class="sub-label blue">Opportunity Scope</div>
+    <div class="sub-text">
+      Plasman is a Canadian Tier 2 specialising in exterior plastic components and assembly — the same product space as SRG Global (now RESRG). As they compete for North American OEM programmes, Plasman needs design support for concept proposals, grille assembly styling, and finish/paint concepts. Smaller team size means design is more frequently outsourced. Their Canada-proximity to RESRG HQ (Troy, Michigan) makes them a competitive intelligence asset as well as a pitch target. Approach their business development or engineering teams in Windsor.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill high"></div></div>
+      <span class="likelihood-pct high">High</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.plasman.com" target="_blank">plasman.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/plasman" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T2-07: Shiloh Industries / Mubea -->
+  <div class="co-card t2">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t2">Tier 2</span>
+        </div>
+        <div class="co-name">SL Corporation (formerly Shiloh)</div>
+        <div class="co-flag-loc">🇺🇸 Valley City, Ohio, USA</div>
+      </div>
+      <div class="co-num">15</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (est.)</div><div class="val highlight">~$800M–1B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~1,800+</div></div>
+      <div class="info-cell"><div class="lbl">Markets</div><div class="val">North America, with OEM-linked global presence</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Lightweighting solutions, NVH solutions, aluminium die casting, stampings, blanks, modular assemblies</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">OEM and Tier 1 customers — body-in-white, powertrain, seating</div></div>
+      <div class="info-cell"><div class="lbl">Differentiation</div><div class="val">Lightweighting & NVH — key EV-era growth drivers</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label blue">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Lightweighting Infographics</span>
+      <span class="scope-tag">Material Solution Visuals</span>
+      <span class="scope-tag">NVH Concept Design</span>
+      <span class="scope-tag">OEM Pitch Decks</span>
+      <span class="scope-tag">Product Photography Art Direction</span>
+    </div>
+    <div class="sub-label blue">Opportunity Scope</div>
+    <div class="sub-text">
+      Shiloh Industries / SL Corporation specialises in lightweighting and NVH solutions — two of the most critical Tier 2 categories for EV platform transition. They supply Tier 1s and OEMs directly. With limited in-house design capacity, they rely on external studios for bid visualisation, material solution graphics, and technical communication decks. Their lightweighting story needs design storytelling to win Tier 1 contracts. Pitch as a design-to-bid partner with engineering visualisation credentials.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill medium"></div></div>
+      <span class="likelihood-pct medium">Medium</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.shiloh.com" target="_blank">shiloh.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/shiloh-industries" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- T2-08: Cooper Standard -->
+  <div class="co-card t2">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+          <span class="tier-pill t2">Tier 1 / 2</span>
+        </div>
+        <div class="co-name">Cooper-Standard Holdings</div>
+        <div class="co-flag-loc">🇺🇸 Northville, Michigan, USA</div>
+      </div>
+      <div class="co-num">16</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (2024 est.)</div><div class="val highlight">~$2.5–3B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="value">~24,000</div></div>
+      <div class="info-cell"><div class="lbl">Countries</div><div class="val">18+ countries across NA, Europe, Asia</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Sealing systems, fuel & brake delivery, anti-vibration systems, fluid transfer systems, weatherstrips</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">Ford, GM, Stellantis, BMW, Daimler, VW, Toyota</div></div>
+      <div class="info-cell"><div class="lbl">India</div><div class="val">India operations present — automotive sealing supply</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label blue">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Sealing System Design</span>
+      <span class="scope-tag">Weatherstrip Styling</span>
+      <span class="scope-tag">Product Concept Renders</span>
+      <span class="scope-tag">Sustainability Decks</span>
+      <span class="scope-tag">OEM Presentation Design</span>
+      <span class="scope-tag">Brand & Marketing Support</span>
+    </div>
+    <div class="sub-label blue">Opportunity Scope</div>
+    <div class="sub-text">
+      Cooper-Standard is a global leader in sealing and fluid handling systems — appearing in the Automotive Decorative Exterior Trims market research as a key player. Their sealing and weatherstrip products are critical for exterior design integration (door frame aesthetics, window seals). They have India operations and need design support for OEM pitch decks, product concept visualisation, and sustainability communications. Pitch as a partner for engineering-design overlap work and bid visualisation support.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill medium"></div></div>
+      <span class="likelihood-pct medium">Medium</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.cooperstandard.com" target="_blank">cooperstandard.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/cooper-standard" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+</div><!-- /tier2-cards -->
+
+
+<!-- MICHIGAN CLUSTER -->
+<section class="tier-section" id="michigan" style="padding-top: 80px;">
+  <div class="tier-header">
+    <div class="tier-title-block">
+      <div class="tier-badge t1" style="background:rgba(30,120,60,0.10);color:#1a7a3c;border:1px solid rgba(30,120,60,0.25);">📍 Michigan Cluster</div>
+      <h2>Michigan-Based<br>Easy-Approach Targets</h2>
+    </div>
+    <p class="tier-desc">
+      These companies are all headquartered within 30 miles of Troy, Michigan — the same metro area as Marutee's Royal Oak office. Face-to-face meetings, local networking events, and NAIAS Detroit introductions are all easily accessible. These are the fastest-to-approach prospects in the entire report.
+    </p>
+  </div>
+</section>
+
+<div class="companies-grid" id="michigan-cards">
+
+  <!-- MI-01: Lear Corporation -->
+  <div class="co-card t1" style="border-left-color:#1a7a3c;">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px;">
+          <span class="tier-pill t1" style="background:rgba(30,120,60,0.10);color:#1a7a3c;">Michigan · Tier 1</span>
+        </div>
+        <div class="co-name">Lear Corporation</div>
+        <div class="co-flag-loc">🇺🇸 Southfield, Michigan — 7 miles from Royal Oak</div>
+      </div>
+      <div class="co-num">MI-1</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (2024)</div><div class="val highlight" style="color:#1a7a3c;">$23.3B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="val">~175,000 globally</div></div>
+      <div class="info-cell"><div class="lbl">Listed</div><div class="val">NYSE: LEA — #1 Detroit-area auto supplier</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Seating systems, E-Systems (wiring harnesses, electronics, power mgmt)</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">GM, Ford, Stellantis, BMW, Mercedes, Toyota, VW</div></div>
+      <div class="info-cell"><div class="lbl">New Launch</div><div class="val">ComfortMax Seat™ (thermal comfort) launching GM vehicles Q2 2025</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label" style="color:#1a7a3c;">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Seat CMF Design</span>
+      <span class="scope-tag">Interior Trim Concepts</span>
+      <span class="scope-tag">ComfortMax Seat Visualisation</span>
+      <span class="scope-tag">E-Systems UI Design</span>
+      <span class="scope-tag">OEM Bid Decks</span>
+      <span class="scope-tag">Sustainability Reports</span>
+    </div>
+    <div class="sub-label" style="color:#1a7a3c;">Opportunity Scope</div>
+    <div class="sub-text">
+      The #1 Detroit-area auto supplier by revenue, headquartered 7 miles from Marutee's Royal Oak office. Lear's Seating division designs premium seat systems for every major OEM — CMF, trim concept visualisation, and OEM bid package design are all regularly outsourced. Their new ComfortMax Seat™ thermal technology needs product visualisation and storytelling design support for OEM pitches. Approach their Seating Design Studio leads or Purchasing Director directly in Southfield. Walk-in proximity is a significant advantage.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill high" style="background:#1a7a3c;"></div></div>
+      <span class="likelihood-pct high" style="color:#1a7a3c;">High ★ Next Door</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.lear.com" target="_blank">lear.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/lear-corporation" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- MI-02: Visteon -->
+  <div class="co-card t1" style="border-left-color:#1a7a3c;">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px;">
+          <span class="tier-pill t1" style="background:rgba(30,120,60,0.10);color:#1a7a3c;">Michigan · Tier 1</span>
+        </div>
+        <div class="co-name">Visteon Corporation</div>
+        <div class="co-flag-loc">🇺🇸 Van Buren Township, Michigan (near Ann Arbor)</div>
+      </div>
+      <div class="co-num">MI-2</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (2024)</div><div class="val highlight" style="color:#1a7a3c;">~$3.76B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="val">~10,000 globally</div></div>
+      <div class="info-cell"><div class="lbl">Listed</div><div class="val">NASDAQ: VC</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Digital instrument clusters, HUDs, infotainment, SmartCore domain controller, BMS</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">Ford, Nissan, Renault, BMW, GM, Honda, Mazda</div></div>
+      <div class="info-cell"><div class="lbl">India Presence</div><div class="val">Visteon India — Chennai, Pune engineering centres</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label" style="color:#1a7a3c;">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Instrument Cluster UI Design</span>
+      <span class="scope-tag">HUD Interface Design</span>
+      <span class="scope-tag">Cockpit UX / HMI</span>
+      <span class="scope-tag">Infotainment Screen Design</span>
+      <span class="scope-tag">SmartCore Visualisation</span>
+      <span class="scope-tag">OEM Programme Graphics</span>
+    </div>
+    <div class="sub-label" style="color:#1a7a3c;">Opportunity Scope</div>
+    <div class="sub-text">
+      Visteon is a pure-play cockpit electronics company — entirely focused on digital instrument clusters, HUDs, and infotainment. Every product they make needs UI/UX design, interface visualisation, and HMI concept design. They have major India engineering centres in Chennai and Pune, meaning they already understand and trust India-based delivery. Approach via their India engineering operations or directly through their Van Buren HQ design leads. HMI/UX and cockpit visual design are perfect fits for the studio's capabilities.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill high" style="background:#1a7a3c;"></div></div>
+      <span class="likelihood-pct high" style="color:#1a7a3c;">High ★ India Ops</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.visteon.com" target="_blank">visteon.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/visteon" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- MI-03: Gentherm -->
+  <div class="co-card t2" style="border-left-color:#1a7a3c;">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px;">
+          <span class="tier-pill t2" style="background:rgba(30,120,60,0.10);color:#1a7a3c;">Michigan · Tier 2</span>
+        </div>
+        <div class="co-name">Gentherm</div>
+        <div class="co-flag-loc">🇺🇸 Northville, Michigan — 25 miles from Royal Oak</div>
+      </div>
+      <div class="co-num">MI-3</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (2024)</div><div class="val highlight" style="color:#1a7a3c;">~$1.47B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="val">~10,000+</div></div>
+      <div class="info-cell"><div class="lbl">Listed</div><div class="val">NASDAQ: THRM</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Heated/cooled seat systems, steering wheel heaters, thermal mgmt tech, lumbar & massage systems</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">BMW, Mercedes, GM, Ford, Hyundai-Kia, Stellantis</div></div>
+      <div class="info-cell"><div class="lbl">Awards (2024)</div><div class="val">$900M+ in new business secured; ComfortFlex & FlexAir launches</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label" style="color:#1a7a3c;">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Seat CMF Design</span>
+      <span class="scope-tag">Thermal Comfort Visualisation</span>
+      <span class="scope-tag">Steering Wheel CMF</span>
+      <span class="scope-tag">Product Concept Renders</span>
+      <span class="scope-tag">OEM Pitch Decks</span>
+      <span class="scope-tag">Lumbar/Massage Interface UI</span>
+    </div>
+    <div class="sub-label" style="color:#1a7a3c;">Opportunity Scope</div>
+    <div class="sub-text">
+      Gentherm is the global leader in automotive thermal comfort technology — heated seats, cooled seats, steering wheel heaters. With $900M+ in new business awards (2024) and multiple new product launches (ComfortFlex, FlexAir), their product marketing and OEM bid visualisation demand is surging. Their seat CMF design, steering wheel CMF, and thermal product storytelling are prime outsource opportunities. Northville HQ is 25 miles from Royal Oak — accessible for in-person meetings. Approach their Product Marketing or Purchasing teams directly.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill high" style="background:#1a7a3c;"></div></div>
+      <span class="likelihood-pct high" style="color:#1a7a3c;">High ★ Growth Mode</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.gentherm.com" target="_blank">gentherm.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/gentherm" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- MI-04: Nexteer Automotive -->
+  <div class="co-card t2" style="border-left-color:#1a7a3c;">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px;">
+          <span class="tier-pill t2" style="background:rgba(30,120,60,0.10);color:#1a7a3c;">Michigan · Tier 1/2</span>
+        </div>
+        <div class="co-name">Nexteer Automotive</div>
+        <div class="co-flag-loc">🇺🇸 Auburn Hills, Michigan — 20 miles from Royal Oak</div>
+      </div>
+      <div class="co-num">MI-4</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (2022)</div><div class="val highlight" style="color:#1a7a3c;">~$3.84B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="val">~12,600 globally</div></div>
+      <div class="info-cell"><div class="lbl">Listed</div><div class="val">SEHK: 1316</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Electric power steering, steering columns, driveline, advanced driver assistance steering</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">GM, Ford, FCA, Stellantis, VW, PSA, Toyota, Hyundai</div></div>
+      <div class="info-cell"><div class="lbl">Sites</div><div class="val">44 locations globally; India presence in Pune</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label" style="color:#1a7a3c;">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Steering Wheel CMF</span>
+      <span class="scope-tag">Interior Column Styling</span>
+      <span class="scope-tag">ADAS Interface Concepts</span>
+      <span class="scope-tag">Product Render Decks</span>
+      <span class="scope-tag">Brand & Trade Show Graphics</span>
+      <span class="scope-tag">OEM Innovation Presentations</span>
+    </div>
+    <div class="sub-label" style="color:#1a7a3c;">Opportunity Scope</div>
+    <div class="sub-text">
+      Nexteer is the global leader in electric power steering — a category transforming rapidly with EV and autonomous vehicles. Their steering wheels, steering columns, and ADAS-linked steer-by-wire products all sit at the intersection of mechanical design and digital HMI. CMF design for steering wheels, column aesthetics, and ADAS interface concept visualisation are active outsource areas. Auburn Hills HQ is 20 miles from Royal Oak — easy cold call or in-person drop-in. India presence in Pune creates a secondary engagement route.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill medium" style="background:#2a9d5c;width:65%;"></div></div>
+      <span class="likelihood-pct medium" style="color:#2a9d5c;">Medium ★ Auburn Hills</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.nexteer.com" target="_blank">nexteer.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/nexteer-automotive" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- MI-05: Adient -->
+  <div class="co-card t2" style="border-left-color:#1a7a3c;">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px;">
+          <span class="tier-pill t1" style="background:rgba(30,120,60,0.10);color:#1a7a3c;">Michigan · Tier 1</span>
+        </div>
+        <div class="co-name">Adient</div>
+        <div class="co-flag-loc">🇺🇸 Plymouth, Michigan — 20 miles from Royal Oak</div>
+      </div>
+      <div class="co-num">MI-5</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (FY2024)</div><div class="val highlight" style="color:#1a7a3c;">~$14.7B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="val">~70,000 globally</div></div>
+      <div class="info-cell"><div class="lbl">Listed</div><div class="val">NYSE: ADNT</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Automotive seating — seat frames, mechanisms, foam, trim covers, complete seat systems</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">Ford, GM, Stellantis, BMW, Mercedes, VW, Toyota, Hyundai</div></div>
+      <div class="info-cell"><div class="lbl">India Presence</div><div class="val">Adient India — Pune & Chennai seating plants</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label" style="color:#1a7a3c;">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Seat CMF Design</span>
+      <span class="scope-tag">Trim Cover Styling</span>
+      <span class="scope-tag">Interior Seat Concept Renders</span>
+      <span class="scope-tag">Fabric & Material Design</span>
+      <span class="scope-tag">Sustainability Storytelling</span>
+      <span class="scope-tag">OEM Programme Bid Decks</span>
+    </div>
+    <div class="sub-label" style="color:#1a7a3c;">Opportunity Scope</div>
+    <div class="sub-text">
+      Adient is the world's largest automotive seating company — spun off from Johnson Controls in 2016. Their seat CMF, trim cover styling, and seat concept visualisation are outsourced regularly to specialist studios. India seating plants in Pune and Chennai mean they already have India supply chain relationships. Plymouth HQ is 20 miles from Royal Oak, making this one of the most geographically convenient Tier 1 approaches on the list. Seat fabric design and CMF are the clearest and fastest outsource entry points — pitch to their Global Design Studio or Purchasing Director.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill high" style="background:#1a7a3c;"></div></div>
+      <span class="likelihood-pct high" style="color:#1a7a3c;">High ★ Seat CMF</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.adient.com" target="_blank">adient.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/adient" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+  <!-- MI-06: Gentex -->
+  <div class="co-card t2" style="border-left-color:#1a7a3c;">
+    <div class="co-top">
+      <div class="co-name-block">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px;">
+          <span class="tier-pill t2" style="background:rgba(30,120,60,0.10);color:#1a7a3c;">Michigan · Tier 2</span>
+        </div>
+        <div class="co-name">Gentex Corporation</div>
+        <div class="co-flag-loc">🇺🇸 Zeeland, Michigan (near Grand Rapids) — 2.5 hrs from Royal Oak</div>
+      </div>
+      <div class="co-num">MI-6</div>
+    </div>
+    <div class="info-row">
+      <div class="info-cell"><div class="lbl">Revenue (2024)</div><div class="val highlight" style="color:#1a7a3c;">~$2.5B USD</div></div>
+      <div class="info-cell"><div class="lbl">Employees</div><div class="val">5,000–10,000</div></div>
+      <div class="info-cell"><div class="lbl">Listed</div><div class="val">NASDAQ: GNTX</div></div>
+      <div class="info-cell"><div class="lbl">Key Products</div><div class="val">Auto-dimming rearview mirrors, camera-monitor systems, dimmable aircraft windows, fire protection</div></div>
+      <div class="info-cell"><div class="lbl">Customers</div><div class="val">All major OEMs globally — mirrors in 90%+ of US vehicles</div></div>
+      <div class="info-cell"><div class="lbl">EV Relevance</div><div class="val">Full Display Mirror™ — camera-based digital mirror for EV/luxury segment</div></div>
+    </div>
+    <div class="divider"></div>
+    <div class="sub-label" style="color:#1a7a3c;">Outsource Areas</div>
+    <div class="scope-tags">
+      <span class="scope-tag">Mirror Bezel CMF Design</span>
+      <span class="scope-tag">Full Display Mirror UI</span>
+      <span class="scope-tag">Camera Monitor System UX</span>
+      <span class="scope-tag">Product Launch Visuals</span>
+      <span class="scope-tag">OEM Presentation Decks</span>
+      <span class="scope-tag">Dimmable Glass Styling Concepts</span>
+    </div>
+    <div class="sub-label" style="color:#1a7a3c;">Opportunity Scope</div>
+    <div class="sub-text">
+      Gentex's Full Display Mirror™ (camera-based digital rearview system) is replacing traditional mirrors in premium and EV vehicles — a product that needs HMI/UI design for its embedded display, alongside CMF for physical bezels. They have no dedicated external design studio and rely on internal teams, creating an outsource opportunity. Approach via their Zeeland HQ product marketing or engineering purchasing — a day-trip from Royal Oak. Their electro-optic products and dimmable glass for aircraft/automotive also need visual storytelling for OEM bid presentations.
+    </div>
+    <div class="likelihood">
+      <span class="likelihood-label">Outsource Likelihood</span>
+      <div class="likelihood-bar"><div class="likelihood-fill medium" style="background:#2a9d5c;width:65%;"></div></div>
+      <span class="likelihood-pct medium" style="color:#2a9d5c;">Medium · Day Trip</span>
+    </div>
+    <div class="co-links">
+      <a class="co-link" href="https://www.gentex.com" target="_blank">gentex.com ↗</a>
+      <a class="co-link li" href="https://www.linkedin.com/company/gentex-corporation" target="_blank">LinkedIn ↗</a>
+    </div>
+  </div>
+
+</div><!-- /michigan-cards -->
+
+<!-- APPROACH SECTION -->
+<section class="approach-section" id="approach">
+  <div class="section-header">
+    <h2>Our Pitch Approach Process</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="approach-grid">
+    <div class="ap-card">
+      <div class="ap-step">01</div>
+      <h3>Intelligence & Targeting</h3>
+      <p>Map each prospect's current design team size, active programmes, and recent OEM wins. Identify the right decision-maker: Purchasing Director, Design Studio Head, or VP Engineering. Use LinkedIn, MarkLines, and AutoCatalogue to build contact lists. Prioritise accounts in active platform bidding cycles.</p>
+    </div>
+    <div class="ap-card">
+      <div class="ap-step">02</div>
+      <h3>Portfolio-Led Cold Outreach</h3>
+      <p>Send a bespoke 4-slide portfolio pack per prospect — showing relevant work (e.g. CMF for Antolin outreach, exterior surfacing for Minth). Lead with a specific vehicle programme they supply (e.g. "We noticed you supply the VW ID.4 B-pillar trim"). No generic decks. First email under 120 words. Follow up at Day 5 and Day 12.</p>
+    </div>
+    <div class="ap-card">
+      <div class="ap-step">03</div>
+      <h3>Proof of Value Project</h3>
+      <p>Offer a low-risk first engagement: a paid discovery sprint (2–3 weeks, fixed scope). Deliverable could be a CMF concept deck for an upcoming programme, a redesign of one exterior element, or a brand presentation for an OEM bid. This lowers the entry barrier and creates a reference project for each account.</p>
+    </div>
+    <div class="ap-card">
+      <div class="ap-step">04</div>
+      <h3>Trade Show Presence</h3>
+      <p>Target key industry events: CES (Las Vegas, Jan), North American International Auto Show (Detroit, Jan), IAA Mobility (Munich, Sep), and Auto Expo (India, Feb). Arrange face-to-face meetings with procurement and design leads at these events. Bring printed portfolio packs and a QR-linked digital showcase.</p>
+    </div>
+    <div class="ap-card">
+      <div class="ap-step">05</div>
+      <h3>India Proximity Pitch</h3>
+      <p>For any company with India operations (Motherson, Toyota Boshoku, OPmobility, Inteva), lead with proximity and cultural alignment. Offer site visits to our Bengaluru studio. Emphasise IATF 16949-aligned design processes, IST timezone overlap with Europe, and 40–60% cost advantage vs. European or US design studios.</p>
+    </div>
+    <div class="ap-card">
+      <div class="ap-step">06</div>
+      <h3>Account Growth Model</h3>
+      <p>Start with one division, one programme. After successful delivery, expand: offer retainer-based design support, add CMF services on top of surfacing, introduce HMI/UX as an up-sell for EV-focused accounts. Target a 12-month journey from cold outreach to retainer arrangement for each Tier 1 account.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="footer-brand">BLR Design Studio <span>×</span> RESRG Intelligence</div>
+    <p style="margin-top:6px;">Bengaluru, India — Global Automotive Design Outsourcing</p>
+  </div>
+  <div style="text-align:right;">
+    <p>16 Companies · 8 Tier 1 · 8 Tier 2</p>
+    <p style="margin-top:4px;">Research compiled May 2025 · For internal BD use only</p>
+  </div>
+</footer>
+
+</body>
+</html>
